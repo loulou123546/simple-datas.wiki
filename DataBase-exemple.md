@@ -1,6 +1,6 @@
 # Exemple de Database
 
-#### Ceci est l'exemple utilisé pour tous le Wiki
+#### Ceci est l'exemple utilisé pour tout le Wiki
 
 **test.json :**
 ```JSON
@@ -13,7 +13,7 @@
     { "PAYS" : "FRANCE", "CONTINENT" : "EUROPE" },
     { "PAYS" : "USA", "CONTINENT" : "AMERIQUE" },
     { "PAYS" : "RUSSIE", "CONTINENT" : "ASIE" },
-    { "PAYS" : "UK", "CONTINENT" : "EUROPE" },
+    { "PAYS" : "ESPAGNE", "CONTINENT" : "EUROPE" },
     { "PAYS" : "ALLEMAGNE", "CONTINENT" : "EUROPE" },
   ]
 }
